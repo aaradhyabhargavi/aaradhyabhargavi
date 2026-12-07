@@ -1,16 +1,26 @@
-## Hi there 👋
+# Aaradhya Bhargavi Singh
 
-<!--
-**aaradhyabhargavi/aaradhyabhargavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm an economics student interested in **how institutions, incentives and power shape economic outcomes, and who those outcomes serve.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Econometrics and Data-Driven Research
+- Building systems that turn data into something meaningful
+- International Political Economy & Finance
+- Geopolitical Risk, Development and Sustainability
+
+I'm interested in the spaces where three kinds of systems overlap:
+- economic systems (incentives)
+- political systems (power)
+- creative systems (how ideas are communicated)
+
+All of them, in different ways, **decide what is seen, what is funded and what is acted upon.**
+
+I care most about research that leads to action, not research that stays on the page.
+
+## Interests
+
+- Capital, Labour and Empires
+- Graphic Design, Videography, & Editing
+- Art History
+- Poetry and Literature
